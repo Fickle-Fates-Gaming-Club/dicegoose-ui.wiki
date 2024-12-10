@@ -2,17 +2,17 @@ Aggressively WIP as of 12/9/2024
 
 ## Tables
 ### User Login Data
-id - PK
-loginName - string
-pwHash - string
-hashAlgoId - FK
-pwSalt - string
-emailAddress - string
-confirmationToken - string - null when completed
-tokenGenerationTime - datetime
-emailValidStatusId - FK
-passwordRecoveryToken - string
-recoveryTokenTime - datetime
+- id - PK
+- loginName - string
+- pwHash - string
+- hashAlgoId - FK
+- pwSalt - string
+- emailAddress - string
+- confirmationToken - string - null when completed
+- tokenGenerationTime - datetime
+- emailValidStatusId - FK
+- passwordRecoveryToken - string
+- recoveryTokenTime - datetime
 
 ### User Hash Algorithms
 id - PK
