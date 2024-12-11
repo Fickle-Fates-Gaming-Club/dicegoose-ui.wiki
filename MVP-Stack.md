@@ -4,6 +4,9 @@
 A) Its a convenient Microsoft product, best believe its not here for our benefit despite what marketing may want us to think
 B) Actions can run slow, particularly in the free tier
 C) Scaling up can be costly
+
+*Relevant Links*
+* [k3s-action | Github Actions](https://github.com/marketplace/actions/actions-k3s)
  
 **Fallback:** [CircleCI](https://circleci.com/) - Gold standard in CI/CD offerings. Slightly more setup and management, if we hit scale and/or GH Actions are a giant PITA, this is a good fallback.
 
@@ -17,10 +20,16 @@ C) Scaling up can be costly
 
 **Fallback:** [Docker](https://www.docker.com/) - It works, proven tech, just not as cool or as useful as kubernetes.
 
+**Relevant Links**
+* [Stateful Sets | Kubernetes](https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/) - Allows for unique & persistent network identity, useful for spinning up dev vs staging vs prod
+
 ---
 # Backend
 ### Data Layer: [SQLite](https://www.sqlite.org/)
 **Why?** Easy, portable, peformant. Great tooling & integrations. Gets out of our way and gets the job done w/ minimal dependencies and overhead.
+
+**Relevant Links**
+* [Running SQLite on Kubernetes: Surprisingly Not Bad | Harvest.io](https://www.getharvest.com/blog/running-sqlite-on-kubernetes-surprisingly-not-bad) - Blog reviewing approach to running rails & sqlite on kubernetes, talks about persistent storage w/ containers being solved via Stateful Sets & experiences
 
 **Fallback:** [PostgreSQL](https://www.postgresql.org/) - Powerful and robust, industry standard. If we need to scale up and roll our own search functionality, would help. But in early stages of things, adds way more overhead than sqlite.
 
